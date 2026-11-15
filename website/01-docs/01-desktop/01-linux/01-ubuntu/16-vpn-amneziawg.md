@@ -95,7 +95,7 @@ $ sudo awg show
 
 <br/>
 
-```sheel
+```shell
 $ sudo apt install libxcb-cursor0
 ```
 
