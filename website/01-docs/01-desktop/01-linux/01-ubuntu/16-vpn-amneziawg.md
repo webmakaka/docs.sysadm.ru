@@ -91,7 +91,7 @@ $ sudo awg show
 ### Какой-то AmneziaVPN клиент с GUI
 
 **Делаю:**  
-2026.11.07
+2026.11.15
 
 <br/>
 
@@ -101,16 +101,16 @@ $ sudo apt install libxcb-cursor0
 
 <br/>
 
-```sheel
+```shell
 // amnezia-client
 https://github.com/amnezia-vpn/amnezia-client/releases/
 
-$ wget https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.0.6/AmneziaVPN_5.1.0.6_linux_x64.run
+$ wget https://github.com/amnezia-vpn/amnezia-client/releases/download/5.1.1.4/AmneziaVPN_5.1.1.4_linux_x64.run
 
 
 // Устанавливается в гуи
-$ chmod +x ./AmneziaVPN_5.1.0.6_linux_x64.run 
-$ ./AmneziaVPN_5.1.0.6_linux_x64.run 
+$ chmod +x ./AmneziaVPN_5.1.1.4_linux_x64.run
+$ ./AmneziaVPN_5.1.1.4_linux_x64.run
 
 
 // Если какая-то амнезия залезла в память и не вылазит

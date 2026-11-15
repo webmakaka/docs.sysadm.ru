@@ -11,7 +11,7 @@ permalink: /desktop/linux/ubuntu/twitch-download-stream/
 <br/>
 
 **Делаю:**  
-2026.07.21
+2026.11.08
 
 <br/>
 
