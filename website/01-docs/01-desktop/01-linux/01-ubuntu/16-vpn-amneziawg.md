@@ -15,6 +15,10 @@ permalink: /desktop/linux/ubuntu/vpn/amneziawg/
 
 <br/>
 
+Выглядит, что [clash](/desktop/linux/ubuntu/vpn/clash/) получше будет для бесплатного использования.
+
+<br/>
+
 ```shell
 $ sudo apt update && sudo apt install resolvconf
 ```
@@ -95,8 +99,8 @@ $ sudo awg show
 
 <br/>
 
-// warp generator  
-https://warp-generation.github.io/
+// warp config generator  
+https://warp-generation-config.github.io/
 
 <br/>
 
