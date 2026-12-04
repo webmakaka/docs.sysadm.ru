@@ -18,3 +18,16 @@ permalink: /desktop/linux/ubuntu/twitch-download-stream/
 ```shell
 $ twitch-dl download -s 00:23:06 -e 00:25:44 https://www.twitch.tv/videos/28354
 ```
+
+<br/>
+
+**Делаю:**  
+2026.12.04
+
+### Оказалось, что можно запустить стрим в плеере
+
+https://twitch.tv/aurateur - стрим который нужно запустить
+
+```shell
+$ streamlink --twitch-disable-ads --player=mpv https://twitch.tv/aurateur best
+```
