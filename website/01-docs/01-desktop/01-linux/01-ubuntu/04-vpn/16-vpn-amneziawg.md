@@ -15,7 +15,7 @@ permalink: /desktop/linux/ubuntu/vpn/amneziawg/
 
 <br/>
 
-Выглядит, что [clash](/desktop/linux/ubuntu/vpn/clash/) получше будет для бесплатного использования.
+Выглядит, что [Clash Verge](/desktop/linux/ubuntu/vpn/clash-verge/) получше будет для бесплатного использования.
 
 <br/>
 
